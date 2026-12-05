@@ -2,8 +2,8 @@ import {Button, FormControlLabel, Stack, styled} from "@mui/material";
 import {FC} from "react";
 import {useTranslation} from "react-i18next";
 
-import {ReactComponent as KingOutlined} from "@/UI/Telegram/ColorPicker/assets/king-outlined.svg";
-import {ReactComponent as QuestionMark} from "@/UI/Telegram/ColorPicker/assets/question-mark.svg";
+import KingOutlined from "@/UI/Telegram/ColorPicker/assets/king-outlined.svg?react";
+import QuestionMark from "@/UI/Telegram/ColorPicker/assets/question-mark.svg?react";
 
 export type ColorPickerValueType = "white" | "black" | "random";
 
