@@ -35,18 +35,22 @@
         "@types/tinycolor2": "^1.4.4",
         "@typescript-eslint/eslint-plugin": "^6.0.0",
         "@typescript-eslint/parser": "^6.0.0",
-        "@vitejs/plugin-basic-ssl": "^1.0.1",
-        "@vitejs/plugin-react": "^4.0.3",
+        "@vitejs/plugin-react": "^4.7.0",
         "eslint": "^8.45.0",
         "eslint-plugin-react-hooks": "^4.6.0",
         "eslint-plugin-react-refresh": "^0.4.3",
         "eslint-plugin-simple-import-sort": "^10.0.0",
         "prettier": "^3.0.3",
         "typescript": "^5.0.2",
-        "vite": "^4.4.5",
+        "vite": "^6.4.4",
         "vite-plugin-checker": "^0.6.1",
-        "vite-plugin-handlebars": "^1.6.0",
-        "vite-plugin-svgr": "^3.2.0",
+        "vite-plugin-svgr": "^4.5.0",
         "vite-tsconfig-paths": "^4.2.0"
+    },
+    "overrides": {
+        "brace-expansion@^1.0.0": "^1.1.21",
+        "engine.io-client": {
+            "ws": "^8.23.0"
+        }
     }
 }
